@@ -1,0 +1,7 @@
+kafka-python
+pandas
+pyarrow
+boto3
+apache-airflow>=2.5.0
+python-dotenv
+jsonschema
